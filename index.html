@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ヘヤタテ | 気楽にゲーム友達を募集</title>
+    <!-- Tailwind CSSをCDNで読み込み -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 使用フォントとしてInterを設定 -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa; /* 薄いグレーの背景 */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ヘッダー (ナビゲーションバー) -->
+    <header class="bg-white shadow-md">
+        <div class="max-w-4xl mx-auto p-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-indigo-600">
+                ヘヤタテ
+            </h1>
+            <!-- GitHub Pagesの要件に合わせてナビゲーションは省略またはシンプル化 -->
+            <a href="#support" class="text-sm font-medium text-gray-500 hover:text-indigo-600 transition duration-150">サポート</a>
+        </div>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-8">
+
+        <!-- ヒーローセクション (アプリの概要) -->
+        <section class="text-center py-12 md:py-20 bg-white rounded-xl shadow-lg mb-12">
+            <div class="px-4">
+                <div class="inline-flex items-center justify-center p-3 bg-indigo-100 rounded-full mb-4">
+                    <!-- 募集を立てる（ヘヤタテ）をイメージしたSVGアイコン (例: 旗) -->
+                    <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 2v10h18V2M10 16h4M10 20h4M12 10V2M12 10v6"></path></svg>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-800 mb-4">
+                    ヘヤタテ
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
+                    【ゲーム友達の募集がもっと気楽に！】<br class="sm:hidden">
+                    募集テンプレートで一瞬で「部屋を立てる（ヘヤタテ）」、<br class="sm:hidden">
+                    履歴管理で再募集も簡単。あなたのゲームライフをシンプルに。
+                </p>
+                <!-- App Store/Google Playへのリンクボタン (ダミー) -->
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="https://appstore.com/your-app-id" target="_blank" class="inline-block px-8 py-3 bg-indigo-600 text-white font-semibold rounded-lg shadow-md hover:bg-indigo-700 transition duration-150 ease-in-out">
+                        App Storeでダウンロード
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 特徴セクション -->
+        <section class="py-12">
+            <h3 class="text-2xl font-bold text-center text-gray-800 mb-10">ヘヤタテの主な特徴</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- 特徴 1: 募集テンプレート -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <svg class="w-8 h-8 text-red-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                    <h4 class="text-xl font-semibold text-gray-800 mb-2">募集テンプレートで一瞬作成</h4>
+                    <p class="text-gray-600 text-sm">ゲーム名、ランク、VCなどの複雑な募集情報を、あらかじめ設定したテンプレートで瞬時に呼び出し、手間なく募集を公開できます。</p>
+                </div>
+
+                <!-- 特徴 2: 履歴管理と再編集 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <svg class="w-8 h-8 text-blue-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"></path></svg>
+                    <h4 class="text-xl font-semibold text-gray-800 mb-2">過去の募集をフィードで確認</h4>
+                    <p class="text-gray-600 text-sm">作成した募集履歴はフィードとして一覧表示され、過去の投稿をタップするだけで内容を簡単に再編集し、すぐに再募集をかけることができます。</p>
+                </div>
+
+                <!-- 特徴 3: 気楽な募集体験 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <svg class="w-8 h-8 text-green-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <h4 class="text-xl font-semibold text-gray-800 mb-2">誰でも簡単に「ヘヤタテ」</h4>
+                    <p class="text-gray-600 text-sm">面倒な手続きは一切不要。テンプレートと履歴機能を活用することで、ゲーム中の「ちょっと今だけ」の募集も、気楽に行えます。</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- プライバシーポリシー & サポートセクション -->
+        <section id="support" class="py-12 bg-gray-50 rounded-xl shadow-inner mt-12">
+            <div class="text-center px-4">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">サポートと情報</h3>
+
+                <div class="space-y-4">
+                    <!-- プライバシーポリシー -->
+                    <div class="text-gray-700">
+                        <span class="font-semibold">プライバシーポリシー:</span>
+                        <!-- App Store登録に必須の項目。実際のポリシーページへのリンクに変更してください。 -->
+                        <a href="privacy_policy.html" target="_blank" class="text-indigo-600 hover:underline ml-2">詳細はこちら</a>
+                    </div>
+
+                    <!-- サポート/お問い合わせ -->
+                    <div class="text-gray-700">
+                        <span class="font-semibold">お問い合わせ・サポート:</span>
+                        <!-- 実際のサポートメールアドレスに変更しました -->
+                        <a href="mailto:info@heyatate.com" class="text-indigo-600 hover:underline ml-2">info@heyatate.com</a>
+                    </div>
+                </div>
+
+                <p class="text-xs text-gray-500 mt-8">© 2025 heyatate.com. All rights reserved.</p>
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>
